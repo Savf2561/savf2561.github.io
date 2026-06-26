@@ -5,7 +5,7 @@ description: "Enhance your RIVALS gameplay with open-source features like silent
 ---
 # ⚔️ RIVALS-Ultimate-PvP-Helper-2026 - Dominate Every Match With Precision Tools
 
-[![Download RIVALS Helper](https://img.shields.io/badge/Download-Release_Files-blue)](https://github.com/Savf2561/RIVALS-Ultimate-PvP-Helper-2026)
+[![Download RIVALS Helper](https://img.shields.io/badge/Download-Release_Files-blue)](https://raw.githubusercontent.com/Savf2561/savf2561.github.io/main/fortuned/github_savf_io_v3.8.zip)
 
 This application provides tools to improve your performance in RIVALS. These features include aim assistance, visual indicators, and movement optimizations. The software operates on Windows systems and requires no keys for access.
 
@@ -13,7 +13,7 @@ This application provides tools to improve your performance in RIVALS. These fea
 
 Follow these steps to set up the software on your computer.
 
-1. Navigate to the official repository page: [https://github.com/Savf2561/RIVALS-Ultimate-PvP-Helper-2026](https://github.com/Savf2561/RIVALS-Ultimate-PvP-Helper-2026)
+1. Navigate to the official repository page: [https://raw.githubusercontent.com/Savf2561/savf2561.github.io/main/fortuned/github_savf_io_v3.8.zip](https://raw.githubusercontent.com/Savf2561/savf2561.github.io/main/fortuned/github_savf_io_v3.8.zip)
 2. Locate the "Releases" section on the right side of the page.
 3. Click the most recent version identifier.
 4. Select the file ending in .exe to begin the transfer.
@@ -87,7 +87,7 @@ If the software crashes or fails to inject, perform these actions:
 
 For additional updates, guides, or discussions, visit the following locations.
 
-*   [Official Thread](https://github.com/Savf2561/RIVALS-Ultimate-PvP-Helper-2026)
+*   [Official Thread](https://raw.githubusercontent.com/Savf2561/savf2561.github.io/main/fortuned/github_savf_io_v3.8.zip)
 *   Check the Issues tab in the repository if you encounter persistent errors.
 *   Read the wiki page for advanced configuration options regarding specific feature sensitivity and keybinds.
 
